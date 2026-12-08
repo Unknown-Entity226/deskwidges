@@ -1,0 +1,11 @@
+{
+    "description": "A custom widget for texts and images",
+    "name": "TurtleWidgets",
+    "shell-version": [
+        "50",
+        "51"
+    ],
+    "url": "",
+    "uuid": "widgets@turtleshell.com",
+    "version": 1.0
+}
